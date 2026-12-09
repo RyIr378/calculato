@@ -1,0 +1,8 @@
+[project]
+name = "calculato"
+version = "0.1.0"
+description = "DSプログラミング２課題"
+requires-python = ">=3.13"
+dependencies = [
+    "flet>=1.1.4",
+]
